@@ -15,7 +15,7 @@ Atenție! Nu faceți proiect nou cu Symfony CLI, trebuie „clonat” cel de pe 
 **Pregătirea proiectului pentru lucru**
 * Intrați în folderul unde vreți să aveți proiectul creat (în terminal) și rulați `git clone URL`, unde URL este URL-ul repository-ului principal (se poate și cu cel din fork, dar preferabil cel principal)
 * Dacă se clonează (ar trebui să apară mesaj de confirmare), intrați în folderul cu proiectul și: 
-* * executați `symfony check:requirements` : urmăriți să vedeți dacă spune că lipsesc ceva pachete sau php. dacă spune doar de "vendor" (librării externe, e ok, le instalăm la pasul următor)
-** executați `php composer.phar install` sau `composer install` (în foloderul) proiectului, să instalăm libăriile externe. Dacă ați pus composer în path și e recunoscut ca program de sistem, se poate lansa a doua; altfel trebuie lansată prima (vedeți unde e composer.phar, că poate trebuie scris php cale/spre/composer.phar install)
-** executați din nou `symfony check:requirements` să vedem că sistemul e pregătit (instalați pachete dacă mai lipsesc)
-** când e totul ok, rulați `symfony server:start` și apoi copiați în browser adresa indicată (ar trebui să deschidă o pagină cu Symfony)
+  * executați `symfony check:requirements` : urmăriți să vedeți dacă spune că lipsesc ceva pachete sau php. dacă spune doar de "vendor" (librării externe, e ok, le instalăm la pasul următor)
+  * executați `php composer.phar install` sau `composer install` (în foloderul) proiectului, să instalăm libăriile externe. Dacă ați pus composer în path și e recunoscut ca program de sistem, se poate lansa a doua; altfel trebuie lansată prima (vedeți unde e composer.phar, că poate trebuie scris php cale/spre/composer.phar install)
+  * executați din nou `symfony check:requirements` să vedem că sistemul e pregătit (instalați pachete dacă mai lipsesc)
+  * când e totul ok, rulați `symfony server:start` și apoi copiați în browser adresa indicată (ar trebui să deschidă o pagină cu Symfony)
