@@ -19,3 +19,19 @@ Atenție! Nu faceți proiect nou cu Symfony CLI, trebuie „clonat” cel de pe 
   * executați `php composer.phar install` sau `composer install` (în foloderul) proiectului, să instalăm libăriile externe. Dacă ați pus composer în path și e recunoscut ca program de sistem, se poate lansa a doua; altfel trebuie lansată prima (vedeți unde e composer.phar, că poate trebuie scris php cale/spre/composer.phar install)
   * executați din nou `symfony check:requirements` să vedem că sistemul e pregătit (instalați pachete dacă mai lipsesc)
   * când e totul ok, rulați `symfony server:start` și apoi copiați în browser adresa indicată (ar trebui să deschidă o pagină cu Symfony)
+
+**Adăugare remote personal**
+Dacă ai clonat din repository principal, vei avea acel URL ca un remote (o conexiune a git). Verifică folosind ``git remote -v`
+Trebuie adăugat și repository personal (cel făcut cu fok): `git remote add nume URL`
+Dacă ai clonat din repo personal, trebuie adăugat cel principal!
+
+**Lucru la o funcționalitate / cerință**
+1. De fiecare dată când se începe o funcționalitate nouă, se face pull din repo principal înainte să ne apucăm
+2. Se face un branch nou local
+3. Ne mutăm pe branch-ul nou
+4. Facem modificările la cod (în orice IDE / text editor)
+5. Facem commit local
+6. Facem merge cu branch-ul principal local
+7. Facem pull (din nou!) de pe repo principal
+8. Dacă totul e ok facem push în repo personal
+9. Facem pull request din contul de github (online), să cerem integrarea din repo personal în cel principal
